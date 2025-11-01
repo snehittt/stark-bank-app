@@ -1,0 +1,555 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>978</width>
+    <height>674</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color:qlineargradient(spread:pad, x1:0.613, y1:0.704545, x2:0.068, y2:1, stop:0.323864 rgba(0, 0, 0, 255), stop:0.33 rgba(255, 255, 255, 255), stop:0.34 rgba(255, 30, 30, 255), stop:0.659091 rgba(255, 85, 255, 255), stop:1 rgba(85, 0, 255, 255))</string>
+  </property>
+  <widget class="QWidget" name="widget" native="true">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>120</y>
+     <width>441</width>
+     <height>531</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color:#071e26;
+border-radius:20px;
+</string>
+   </property>
+   <widget class="QLabel" name="label_2">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>390</y>
+      <width>361</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font: 28pt &quot;Bauhaus 93&quot;;COLOR:WHITE;</string>
+    </property>
+    <property name="text">
+     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;WELCOME&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_5">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>440</y>
+      <width>391</width>
+      <height>71</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font: 28pt &quot;Bauhaus 93&quot;;COLOR:WHITE;</string>
+    </property>
+    <property name="text">
+     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;TO ADMIN PORTAL&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_4">
+    <property name="geometry">
+     <rect>
+      <x>-90</x>
+      <y>-30</y>
+      <width>551</width>
+      <height>431</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;img src=&quot;:/Image/Screenshot 2023-05-15 191915.png&quot;/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QWidget" name="widget_2" native="true">
+   <property name="geometry">
+    <rect>
+     <x>480</x>
+     <y>120</y>
+     <width>471</width>
+     <height>531</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color:#071e26;
+border-radius:20px;
+</string>
+   </property>
+   <widget class="QLabel" name="label_3">
+    <property name="geometry">
+     <rect>
+      <x>50</x>
+      <y>10</y>
+      <width>381</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font: 26pt &quot;Bauhaus 93&quot;;COLOR:WHITE;</string>
+    </property>
+    <property name="text">
+     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;CHOOSE AN ACTION&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="error_2">
+    <property name="geometry">
+     <rect>
+      <x>80</x>
+      <y>370</y>
+      <width>201</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color:red;
+font: 12pt &quot;Segoe UI&quot;;</string>
+    </property>
+    <property name="text">
+     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="deleteuser">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>170</y>
+      <width>201</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>11</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton#deleteuser{
+    background-color: qlineargradient(spread:pad, x1:0.449, y1:0.482864, x2:1, y2:1, stop:0 rgba(12, 131,120, 219), stop:1 rgba(85, 98, 112, 255));
+    color:rgba(255,255,255,210);
+    border-radius:5px;
+}
+
+QPushButton#deleteuser:hover{
+    background-color: qlineargradient(spread:pad, x1:0.449, y1:0.482864, x2:1, y2:1, stop:0 rgba(150, 123,111, 219), stop:1 rgba(85, 81, 84, 255));
+}
+
+QPushButton#deleteuser:pressed{
+    padding-left:5px;
+    padding-top:5px;
+    background-color:rgba(150,123,111,255);
+}</string>
+    </property>
+    <property name="text">
+     <string>DELETE USER</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="find">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>80</y>
+      <width>201</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>11</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton#find{
+    background-color: qlineargradient(spread:pad, x1:0.449, y1:0.482864, x2:1, y2:1, stop:0 rgba(12, 131,120, 219), stop:1 rgba(85, 98, 112, 255));
+    color:rgba(255,255,255,210);
+    border-radius:5px;
+}
+
+QPushButton#find:hover{
+    background-color: qlineargradient(spread:pad, x1:0.449, y1:0.482864, x2:1, y2:1, stop:0 rgba(150, 123,111, 219), stop:1 rgba(85, 81, 84, 255));
+}
+
+QPushButton#find:pressed{
+    padding-left:5px;
+    padding-top:5px;
+    background-color:rgba(150,123,111,255);
+}</string>
+    </property>
+    <property name="text">
+     <string>FIND USER</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="cradmin">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>260</y>
+      <width>201</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>11</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton#cradmin{
+    background-color: qlineargradient(spread:pad, x1:0.449, y1:0.482864, x2:1, y2:1, stop:0 rgba(12, 131,120, 219), stop:1 rgba(85, 98, 112, 255));
+    color:rgba(255,255,255,210);
+    border-radius:5px;
+}
+
+QPushButton#cradmin:hover{
+    background-color: qlineargradient(spread:pad, x1:0.449, y1:0.482864, x2:1, y2:1, stop:0 rgba(150, 123,111, 219), stop:1 rgba(85, 81, 84, 255));
+}
+
+QPushButton#cradmin:pressed{
+    padding-left:5px;
+    padding-top:5px;
+    background-color:rgba(150,123,111,255);
+}</string>
+    </property>
+    <property name="text">
+     <string>ADD AN ADMIN</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="vr">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>350</y>
+      <width>201</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>11</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton#vr{
+    background-color: qlineargradient(spread:pad, x1:0.449, y1:0.482864, x2:1, y2:1, stop:0 rgba(12, 131,120, 219), stop:1 rgba(85, 98, 112, 255));
+    color:rgba(255,255,255,210);
+    border-radius:5px;
+}
+
+QPushButton#vr:hover{
+    background-color: qlineargradient(spread:pad, x1:0.449, y1:0.482864, x2:1, y2:1, stop:0 rgba(150, 123,111, 219), stop:1 rgba(85, 81, 84, 255));
+}
+
+QPushButton#vr:pressed{
+    padding-left:5px;
+    padding-top:5px;
+    background-color:rgba(150,123,111,255);
+}</string>
+    </property>
+    <property name="text">
+     <string>VIEW ACCOUNT REQUESTS</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="vcr">
+    <property name="geometry">
+     <rect>
+      <x>250</x>
+      <y>80</y>
+      <width>201</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>11</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton#vcr{
+    background-color: qlineargradient(spread:pad, x1:0.449, y1:0.482864, x2:1, y2:1, stop:0 rgba(12, 131,120, 219), stop:1 rgba(85, 98, 112, 255));
+    color:rgba(255,255,255,210);
+    border-radius:5px;
+}
+
+QPushButton#vcr:hover{
+    background-color: qlineargradient(spread:pad, x1:0.449, y1:0.482864, x2:1, y2:1, stop:0 rgba(150, 123,111, 219), stop:1 rgba(85, 81, 84, 255));
+}
+
+QPushButton#vcr:pressed{
+    padding-left:5px;
+    padding-top:5px;
+    background-color:rgba(150,123,111,255);
+}</string>
+    </property>
+    <property name="text">
+     <string>VIEW CARD REQUESTS</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="vcr_2">
+    <property name="geometry">
+     <rect>
+      <x>250</x>
+      <y>170</y>
+      <width>201</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>11</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton#vcr_2{
+    background-color: qlineargradient(spread:pad, x1:0.449, y1:0.482864, x2:1, y2:1, stop:0 rgba(12, 131,120, 219), stop:1 rgba(85, 98, 112, 255));
+    color:rgba(255,255,255,210);
+    border-radius:5px;
+}
+
+QPushButton#vcr_2:hover{
+    background-color: qlineargradient(spread:pad, x1:0.449, y1:0.482864, x2:1, y2:1, stop:0 rgba(150, 123,111, 219), stop:1 rgba(85, 81, 84, 255));
+}
+
+QPushButton#vcr_2:pressed{
+    padding-left:5px;
+    padding-top:5px;
+    background-color:rgba(150,123,111,255);
+}</string>
+    </property>
+    <property name="text">
+     <string>VIEW LOAN REQUESTS</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="nr">
+    <property name="geometry">
+     <rect>
+      <x>250</x>
+      <y>350</y>
+      <width>201</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>11</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton#nr{
+    background-color: qlineargradient(spread:pad, x1:0.449, y1:0.482864, x2:1, y2:1, stop:0 rgba(12, 131,120, 219), stop:1 rgba(85, 98, 112, 255));
+    color:rgba(255,255,255,210);
+    border-radius:5px;
+}
+
+QPushButton#nr:hover{
+    background-color: qlineargradient(spread:pad, x1:0.449, y1:0.482864, x2:1, y2:1, stop:0 rgba(150, 123,111, 219), stop:1 rgba(85, 81, 84, 255));
+}
+
+QPushButton#nr:pressed{
+    padding-left:5px;
+    padding-top:5px;
+    background-color:rgba(150,123,111,255);
+}</string>
+    </property>
+    <property name="text">
+     <string>NRI LOAN REQUEST</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="nr_2">
+    <property name="geometry">
+     <rect>
+      <x>250</x>
+      <y>260</y>
+      <width>201</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>11</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton#nr_2{
+    background-color: qlineargradient(spread:pad, x1:0.449, y1:0.482864, x2:1, y2:1, stop:0 rgba(12, 131,120, 219), stop:1 rgba(85, 98, 112, 255));
+    color:rgba(255,255,255,210);
+    border-radius:5px;
+}
+
+QPushButton#nr_2:hover{
+    background-color: qlineargradient(spread:pad, x1:0.449, y1:0.482864, x2:1, y2:1, stop:0 rgba(150, 123,111, 219), stop:1 rgba(85, 81, 84, 255));
+}
+
+QPushButton#nr_2:pressed{
+    padding-left:5px;
+    padding-top:5px;
+    background-color:rgba(150,123,111,255);
+}</string>
+    </property>
+    <property name="text">
+     <string>NRI ACCOUNT REQUEST</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="blr">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>440</y>
+      <width>201</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>11</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton#blr{
+    background-color: qlineargradient(spread:pad, x1:0.449, y1:0.482864, x2:1, y2:1, stop:0 rgba(12, 131,120, 219), stop:1 rgba(85, 98, 112, 255));
+    color:rgba(255,255,255,210);
+    border-radius:5px;
+}
+
+QPushButton#blr:hover{
+    background-color: qlineargradient(spread:pad, x1:0.449, y1:0.482864, x2:1, y2:1, stop:0 rgba(150, 123,111, 219), stop:1 rgba(85, 81, 84, 255));
+}
+
+QPushButton#blr:pressed{
+    padding-left:5px;
+    padding-top:5px;
+    background-color:rgba(150,123,111,255);
+}</string>
+    </property>
+    <property name="text">
+     <string>BUSINESS LOAN REQUEST</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="ins">
+    <property name="geometry">
+     <rect>
+      <x>250</x>
+      <y>440</y>
+      <width>201</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>11</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton#ins{
+    background-color: qlineargradient(spread:pad, x1:0.449, y1:0.482864, x2:1, y2:1, stop:0 rgba(12, 131,120, 219), stop:1 rgba(85, 98, 112, 255));
+    color:rgba(255,255,255,210);
+    border-radius:5px;
+}
+
+QPushButton#ins:hover{
+    background-color: qlineargradient(spread:pad, x1:0.449, y1:0.482864, x2:1, y2:1, stop:0 rgba(150, 123,111, 219), stop:1 rgba(85, 81, 84, 255));
+}
+
+QPushButton#ins:pressed{
+    padding-left:5px;
+    padding-top:5px;
+    background-color:rgba(150,123,111,255);
+}</string>
+    </property>
+    <property name="text">
+     <string>INSURANCE REQUEST</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QWidget" name="widget_3" native="true">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>20</y>
+     <width>931</width>
+     <height>80</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color:#071e26;
+border-radius:20px;
+
+</string>
+   </property>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>330</x>
+      <y>20</y>
+      <width>371</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Berlin Sans FB Demi</family>
+      <pointsize>36</pointsize>
+      <italic>false</italic>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color:white;
+font: 700 36pt &quot;Berlin Sans FB Demi&quot;;
+</string>
+    </property>
+    <property name="text">
+     <string>ADMIN ACTIONS</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="ba5">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>10</y>
+      <width>61</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">
+font: 700 36pt &quot;Segoe UI&quot;;color:white;
+background-color:black;</string>
+    </property>
+    <property name="text">
+     <string>⇦</string>
+    </property>
+   </widget>
+  </widget>
+ </widget>
+ <resources>
+  <include location="resimage.qrc"/>
+ </resources>
+ <connections/>
+</ui>

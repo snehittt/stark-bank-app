@@ -1,0 +1,13 @@
+<RCC>
+  <qresource prefix="Image">
+    <file>Screenshot 2023-05-13 154917.png</file>
+    <file>1155149.jpg</file>
+    <file>wp2639448.png</file>
+  </qresource>
+  <qresource prefix="newPrefix">
+    <file>OIP.jpg</file>
+  </qresource>
+  <qresource prefix="newPrefix">
+    <file>bank-building.jpg</file>
+  </qresource>
+</RCC>
